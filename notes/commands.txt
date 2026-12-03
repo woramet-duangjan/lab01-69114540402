@@ -1,0 +1,5 @@
+git clone https://github.com/woramet-duangjan/lab01-69114540402.git
+git status
+git add main.py
+git commit -m "add main.py"
+git push

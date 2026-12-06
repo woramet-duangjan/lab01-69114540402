@@ -5,11 +5,19 @@
 
 ## การติดตั้ง
 
-ยังไม่ได้เขียน
+1.สร้าง Virtual Environment และเปิดใช้งาน:
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
 
 ## การตั้งค่า
+APP_NAME=textkit
 
-ยังไม่ได้เขียน
+API_KEY=<ใส่รหัส API Key ของคุณ>
+
+MAX_WORDS=5
+
+STUDENT_ID=<รหัสนักศึกษา 11 หลัก>
 
 ## การรัน
 
@@ -20,4 +28,4 @@ pytest -v
 
 ## ผู้จัดทำ
 
-ยังไม่ระบุ
+นาย วรเมธ ดวงจันทร์ 69114540402
